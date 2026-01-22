@@ -1,0 +1,28 @@
+	Including scri comparison project
+	
+General idea: perform evolutions of hyperbolic equations with Cauchy slicing + extrapolation/Cauchy-exctraction/Cauchy-matching and compare all of them at against analytical solution and against hyperboloidal (with different height functions) 
+Model equations: Wave equation (for sure). Ugly equation?  Burgers equation. Vector potential en EM with Lorentz gauge. With sources? "Telegrapher's equations"? Systems of equations? Maybe a prototype example for which null evolution is weakly hyperbolic but hyperboloidal is not?
+
+
+GENERAL To do list
+- Try to find analytic solution for ugly equations
+- Look for equations with known analytical solution. Is there any nonlinear-hyperbolic equation with known analytic solution?
+- Find how to perform single-null and double-null evolutions
+- Find how to perform CCM evolutions
+- Think which codes to use and how to include null evolution/extrapolation in them
+
+
+
+
+	To do list January 22
+Ines:
+- Read master thesis 
+- Look for difference between 2D and 3D
+- Understand extrapolation method in using codes
+- Look on the internet for analytic solutions of hyperbolic equations
+
+Christian:
+- Find previous GBUF NRPy+ project
+- Read about null evolution
+- Look on the internet for analytic solutions of hyperbolic equations
+- Find Anil Zenginoglu's paper about GW extraction comparisons to hyperboloidal
